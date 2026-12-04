@@ -1,0 +1,26 @@
+# SabzScore - Ibtidaa Tech design system
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F6FB"
+textColor = "#111827"
+linkColor = "#4F46E5"
+borderColor = "#E6E8F0"
+dataframeBorderColor = "#E6E8F0"
+dataframeHeaderBackgroundColor = "#F5F6FB"
+showWidgetBorder = true
+baseRadius = "0.7rem"
+buttonRadius = "0.55rem"
+baseFontSize = 15
+font = "Plus Jakarta Sans, Inter, -apple-system, Segoe UI, sans-serif"
+headingFont = "Plus Jakarta Sans, Inter, -apple-system, Segoe UI, sans-serif"
+codeFont = "JetBrains Mono, SFMono-Regular, Consolas, monospace"
+chartCategoricalColors = ["#4F46E5", "#0D9488", "#D97706", "#E11D48", "#0284C7", "#7C3AED", "#15803D", "#64748B", "#DB2777", "#CA8A04"]
+chartSequentialColors = ["#EEF0FD", "#DDE1FB", "#C3C9F7", "#A5ADF2", "#8790EC", "#6B74E6", "#4F46E5", "#4038C4", "#322CA0", "#25217C"]
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
