@@ -1,6 +1,6 @@
 # SabzScore
 
-**Sustainable product intelligence — by [Ibtidaa Tech](https://github.com/khurramrashidd)**
+**Sustainable product intelligence — by [Ibtidaa Tech](https://ibtidaatech.com)**
 
 *Sabz* (سبز / सब्ज़) means **green**. SabzScore turns a product's carbon, water, sourcing,
 manufacturing and certification data into one transparent 0–100 rating, then lets you re-weight that
