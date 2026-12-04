@@ -8,7 +8,7 @@ rating around the things you personally care about.
 
 Aligned with **UN SDG 12 — Responsible Consumption and Production**.
 
-**Live demo:** [_add your Streamlit Cloud URL here after the first deploy_](https://sabzscore.streamlit.app/)
+**Live demo:** https://sabzscore.streamlit.app/
 
 ---
 
