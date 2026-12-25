@@ -196,5 +196,8 @@ SabzScore uses the Ibtidaa Tech house style, defined once in `.streamlit/config.
 
 ## Licence and attribution
 
-Application code © Ibtidaa Tech. The `boavizta-data-us.csv` dataset is © Boavizta contributors and
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
+
+The `boavizta-data-us.csv` dataset is © Boavizta contributors and
 is redistributed under the Open Database License (ODbL) v1.0; see the link above for terms.
